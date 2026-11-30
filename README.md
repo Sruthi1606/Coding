@@ -14,6 +14,7 @@
 | [1254-number-of-closed-islands](https://github.com/Sruthi1606/Coding/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Sruthi1606/Coding/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sruthi1606/Coding/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Sruthi1606/Coding/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sruthi1606/Coding/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sruthi1606/Coding/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/Sruthi1606/Coding/tree/master/1582-special-positions-in-a-binary-matrix) |
@@ -97,6 +98,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sruthi1606/Coding/tree/master/0169-majority-element) |
+| [1357-apply-discount-every-n-orders](https://github.com/Sruthi1606/Coding/tree/master/1357-apply-discount-every-n-orders) |
 | [2352-equal-row-and-column-pairs](https://github.com/Sruthi1606/Coding/tree/master/2352-equal-row-and-column-pairs) |
 | [2747-count-zero-request-servers](https://github.com/Sruthi1606/Coding/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sruthi1606/Coding/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -295,6 +297,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sruthi1606/Coding/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Sruthi1606/Coding/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
