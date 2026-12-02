@@ -11,6 +11,7 @@
 | [0169-majority-element](https://github.com/Sruthi1606/Coding/tree/master/0169-majority-element) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sruthi1606/Coding/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sruthi1606/Coding/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Sruthi1606/Coding/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Sruthi1606/Coding/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sruthi1606/Coding/tree/master/1352-product-of-the-last-k-numbers) |
@@ -72,6 +73,7 @@
 | [0015-3sum](https://github.com/Sruthi1606/Coding/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/Sruthi1606/Coding/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sruthi1606/Coding/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sruthi1606/Coding/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sruthi1606/Coding/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sruthi1606/Coding/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -99,6 +101,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sruthi1606/Coding/tree/master/0169-majority-element) |
+| [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Sruthi1606/Coding/tree/master/1357-apply-discount-every-n-orders) |
 | [2352-equal-row-and-column-pairs](https://github.com/Sruthi1606/Coding/tree/master/2352-equal-row-and-column-pairs) |
 | [2747-count-zero-request-servers](https://github.com/Sruthi1606/Coding/tree/master/2747-count-zero-request-servers) |
@@ -162,6 +165,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Sruthi1606/Coding/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/Sruthi1606/Coding/tree/master/0112-path-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Sruthi1606/Coding/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Sruthi1606/Coding/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Sruthi1606/Coding/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -176,6 +180,7 @@
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Sruthi1606/Coding/tree/master/0112-path-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Sruthi1606/Coding/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Sruthi1606/Coding/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Sruthi1606/Coding/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -197,6 +202,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Sruthi1606/Coding/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Sruthi1606/Coding/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sruthi1606/Coding/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -226,6 +232,7 @@
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [2409-count-days-spent-together](https://github.com/Sruthi1606/Coding/tree/master/2409-count-days-spent-together) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Sruthi1606/Coding/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Sruthi1606/Coding/tree/master/3863-minimum-operations-to-sort-a-string) |
