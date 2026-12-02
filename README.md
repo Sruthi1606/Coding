@@ -6,6 +6,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sruthi1606/Coding/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Sruthi1606/Coding/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Sruthi1606/Coding/tree/master/0035-search-insert-position) |
 | [0169-majority-element](https://github.com/Sruthi1606/Coding/tree/master/0169-majority-element) |
@@ -100,6 +101,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sruthi1606/Coding/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Sruthi1606/Coding/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Sruthi1606/Coding/tree/master/1357-apply-discount-every-n-orders) |
