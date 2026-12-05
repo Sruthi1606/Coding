@@ -155,6 +155,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Sruthi1606/Coding/tree/master/0094-binary-tree-inorder-traversal) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Sruthi1606/Coding/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sruthi1606/Coding/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
 | ------- |
@@ -238,6 +239,7 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [2409-count-days-spent-together](https://github.com/Sruthi1606/Coding/tree/master/2409-count-days-spent-together) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sruthi1606/Coding/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Sruthi1606/Coding/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Sruthi1606/Coding/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sruthi1606/Coding/tree/master/3884-first-matching-character-from-both-ends) |
@@ -294,6 +296,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Sruthi1606/Coding/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2352-equal-row-and-column-pairs](https://github.com/Sruthi1606/Coding/tree/master/2352-equal-row-and-column-pairs) |
 | [3360-stone-removal-game](https://github.com/Sruthi1606/Coding/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sruthi1606/Coding/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
 |  |
 | ------- |
