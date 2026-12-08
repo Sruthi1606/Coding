@@ -9,7 +9,7 @@ public:
         }
         for(int i=0;i<n;i++){
             long long t=p[i]/(i+1);
-            int x=0;
+            long long x=0;
             if(i!=n-1){
                 x=(p[n-1]-p[i])/(n-i-1);
             }
