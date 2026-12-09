@@ -25,6 +25,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sruthi1606/Coding/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sruthi1606/Coding/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Sruthi1606/Coding/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Sruthi1606/Coding/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sruthi1606/Coding/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2352-equal-row-and-column-pairs](https://github.com/Sruthi1606/Coding/tree/master/2352-equal-row-and-column-pairs) |
 | [2747-count-zero-request-servers](https://github.com/Sruthi1606/Coding/tree/master/2747-count-zero-request-servers) |
@@ -108,6 +109,7 @@
 | [0169-majority-element](https://github.com/Sruthi1606/Coding/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Sruthi1606/Coding/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/Sruthi1606/Coding/tree/master/2301-match-substring-after-replacement) |
 | [2352-equal-row-and-column-pairs](https://github.com/Sruthi1606/Coding/tree/master/2352-equal-row-and-column-pairs) |
 | [2747-count-zero-request-servers](https://github.com/Sruthi1606/Coding/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sruthi1606/Coding/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -244,6 +246,7 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sruthi1606/Coding/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Sruthi1606/Coding/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Sruthi1606/Coding/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sruthi1606/Coding/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Sruthi1606/Coding/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -387,4 +390,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sruthi1606/Coding/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Sruthi1606/Coding/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
