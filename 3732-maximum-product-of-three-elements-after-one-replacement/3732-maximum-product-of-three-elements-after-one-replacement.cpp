@@ -4,7 +4,7 @@ public:
 		long long mx=0,mx1=0;
         int n=nums.size();
 		for(int i=0;i<n;i++){
-			long long x=abs((long long)nums[i]);
+			int x=abs(nums[i]);
 			if(x>mx){
 				mx1=mx;
 				mx=x;
