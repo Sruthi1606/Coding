@@ -221,6 +221,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Sruthi1606/Coding/tree/master/0010-regular-expression-matching) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sruthi1606/Coding/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sruthi1606/Coding/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sruthi1606/Coding/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -264,6 +265,7 @@
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Sruthi1606/Coding/tree/master/0010-regular-expression-matching) |
 | [1202-smallest-string-with-swaps](https://github.com/Sruthi1606/Coding/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sruthi1606/Coding/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sruthi1606/Coding/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -428,4 +430,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sruthi1606/Coding/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Recursion
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/Sruthi1606/Coding/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
